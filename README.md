@@ -105,7 +105,7 @@ Finite real weighted transitions give the constructive upper bounds. The lower b
 With Elan and Python 3 installed, run
 
 ```sh
-lake exe cache get AlignedSampling.lean
+lake exe cache get
 LEAN_NUM_THREADS=1 nice -n 10 lake build AlignedSampling
 LEAN_NUM_THREADS=1 nice -n 10 lake env lean Audit.lean
 python3 check_small.py
