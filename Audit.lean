@@ -1,0 +1,37 @@
+import AlignedSampling
+
+#print axioms AlignedSampling.trace_output
+#print axioms AlignedSampling.trace_hit
+#print axioms AlignedSampling.trace_one
+#print axioms AlignedSampling.trace_nonneg
+#print axioms AlignedSampling.outProb_exact
+#print axioms AlignedSampling.hitProb_exact
+#print axioms AlignedSampling.coordinate_lower
+#print axioms AlignedSampling.instance_lower
+#print axioms AlignedSampling.star_optimal
+#print axioms AlignedSampling.two_token_conditioned
+#print axioms AlignedSampling.operational_optimal
+#print axioms AlignedSampling.sparse_lower
+#print axioms AlignedSampling.sparse_mix_TV
+#print axioms AlignedSampling.sparse_mix_attains
+#print axioms AlignedSampling.sparse_frontier
+#print axioms AlignedSampling.sparse_budget
+#print axioms AlignedSampling.scan_all
+#print axioms AlignedSampling.scan_count
+#print axioms AlignedSampling.scan_rank
+#print axioms AlignedSampling.scan_baseline_cost
+#print axioms AlignedSampling.binary_frontier_lower
+#print axioms AlignedSampling.cached_output_limit
+#print axioms AlignedSampling.cached_prefix_limit
+#print axioms AlignedSampling.Tree.cut_eq_path_sum
+#print axioms AlignedSampling.Tree.cut_force
+#print axioms AlignedSampling.Tree.cut_force_child
+#print axioms AlignedSampling.Tree.row_lower
+#print axioms AlignedSampling.Tree.certified_row_optimal
+#print axioms AlignedSampling.Tree.marker_force_positive
+#print axioms AlignedSampling.Tree.marker_row_optimal
+#print axioms AlignedSampling.Tree.marker_tree_optimal
+#print axioms AlignedSampling.Tree.encode_injective
+#print axioms AlignedSampling.Tree.encode_covers
+#print axioms AlignedSampling.Tree.two_certified_optimal
+#print axioms AlignedSampling.Tree.two_marker_tree_optimal

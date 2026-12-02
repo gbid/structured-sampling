@@ -1,0 +1,50 @@
+Verification, 2026-12-01 UTC
+Lean 4.34.1 and mathlib v4.34.1
+
+✔ [3139/3141] Built AlignedSampling.Marker (2.2s)
+✔ [3140/3141] Built AlignedSampling (1.9s)
+Build completed successfully (3141 jobs).
+
+'AlignedSampling.trace_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.trace_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.trace_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.outProb_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.hitProb_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.coordinate_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.instance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.star_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.two_token_conditioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.operational_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.sparse_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.sparse_mix_TV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.sparse_mix_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.sparse_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.sparse_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.scan_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.scan_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.scan_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.scan_baseline_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.binary_frontier_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.cached_output_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.cached_prefix_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.cut_eq_path_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.cut_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.cut_force_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.row_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.certified_row_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.marker_force_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.marker_row_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.marker_tree_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.encode_injective' depends on axioms: [propext, Quot.sound]
+'AlignedSampling.Tree.encode_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.two_certified_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedSampling.Tree.two_marker_tree_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+48 capped-star vectors passed exact permutation enumeration.
+36 sparse-star mixtures passed exact TV and cost checks.
+Horizon 2, alphabet ab#: 4 row bounds, 4 reachable caches, exact expected cost 6037/2610 (2.313027).
+Horizon 3, alphabet ab#: 13 row bounds, 16 reachable caches, exact expected cost 88556255549016698089/26499483550805821930 (3.341811).
+Horizon 3, alphabet ab#!: 21 row bounds, 4 reachable caches, exact expected cost 2008894/649233 (3.094257).
+
+10 project Lean source files scanned. No proof placeholders or project axiom declarations.
